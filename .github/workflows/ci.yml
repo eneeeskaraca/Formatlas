@@ -60,7 +60,7 @@ jobs:
         env:
           QT_QPA_PLATFORM: offscreen
           FORMATLAS_LANGUAGE: tr
-        run: pytest
+        run: python -m pytest
 
       - name: Compile and run C# installer tests
         shell: powershell
