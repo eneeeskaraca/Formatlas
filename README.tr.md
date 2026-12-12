@@ -18,9 +18,9 @@ Formatlas, görsel, video, ses, PDF, belge, disk ve arşiv işlerini tek bir Win
 - **Kaynak dosyaları korur:** Orijinal dosyaların üzerine asla yazılmaz; ad çakışmalarında yeni çıktılar otomatik numaralandırılır.
 - **Türkçe ve İngilizce arayüz:** Ayarlar’dan yeniden başlatmaya gerek kalmadan anında dil değiştirilebilir.
 
-![Formatlas masaüstü arayüzü](docs/media/formatlas-screenshot.png)
+![Formatlas masaüstü arayüzü](docs/media/formatlas-screenshot-tr.png)
 
-![Formatlas kısa tanıtım](docs/media/formatlas-demo.gif)
+![Formatlas kısa tanıtım](docs/media/formatlas-demo-tr.gif)
 
 ---
 
