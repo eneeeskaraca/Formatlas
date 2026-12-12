@@ -213,7 +213,7 @@ Powered by bundled [FFmpeg](https://ffmpeg.org/) (FFmpeg, FFprobe, FFplay):
 ## Installation & Uninstallation
 
 ### Windows Installer (Recommended)
-1. Download `Formatlas-<version>-Setup.msi` from the [Latest Release](https://github.com/eneeeskaraca/Formatlas/releases/latest).
+1. Download `Formatlas-<version>-Setup.msi` (~450 MB — includes bundled FFmpeg, Qt, and offline codecs so everything runs locally) from the [Latest Release](https://github.com/eneeeskaraca/Formatlas/releases/latest).
 2. Run the installer and launch **Formatlas** from the Start menu or desktop shortcut.
 3. Uninstall anytime via **Settings → Apps → Installed apps → Formatlas → Uninstall**. The uninstaller cleanly closes running/tray instances and removes staged updates, preferences, context-menu entries, and startup registration while preserving your files.
 

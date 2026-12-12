@@ -213,7 +213,7 @@ Paketle gelen [FFmpeg](https://ffmpeg.org/) (FFmpeg, FFprobe, FFplay) ile çalı
 ## Kurulum ve Kaldırma
 
 ### Windows Kurulum Paketi (Önerilen)
-1. [En son sürümden](https://github.com/eneeeskaraca/Formatlas/releases/latest) `Formatlas-<sürüm>-Setup.msi` dosyasını indirin.
+1. [En son sürümden](https://github.com/eneeeskaraca/Formatlas/releases/latest) `Formatlas-<sürüm>-Setup.msi` dosyasını indirin (yaklaşık 450 MB — FFmpeg, Qt ve çevrimdışı çözücüler pakete dahildir).
 2. Kurulumu tamamlayıp Başlat menüsünden veya masaüstünden **Formatlas**’ı açın.
 3. Kaldırmak için **Ayarlar → Uygulamalar → Yüklü uygulamalar → Formatlas → Kaldır** yolunu kullanın. Kaldırıcı açık ve bildirim alanındaki pencereleri kapatır; güncelleme kopyalarını, ayarları, sağ tık komutlarını ve başlangıç kaydını temizler (kişisel dosyalarınıza dokunmaz).
 
