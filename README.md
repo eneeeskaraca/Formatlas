@@ -5,6 +5,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/eneeeskaraca/Formatlas)](https://github.com/eneeeskaraca/Formatlas/releases/latest)
 [![Türkçe README](https://img.shields.io/badge/README-T%C3%BCrk%C3%A7e-E30A17?style=flat)](README.tr.md)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/eneskaraca)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/eneeeskaraca)
 
 **English** · [Türkçe](README.tr.md)
 
