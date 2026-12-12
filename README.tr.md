@@ -3,6 +3,7 @@
 [![CI](https://github.com/eneeeskaraca/Formatlas/actions/workflows/ci.yml/badge.svg)](https://github.com/eneeeskaraca/Formatlas/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 [![Latest Release](https://img.shields.io/github/v/release/eneeeskaraca/Formatlas)](https://github.com/eneeeskaraca/Formatlas/releases/latest)
+[![English README](https://img.shields.io/badge/README-English-1f6feb?style=flat)](README.md)
 
 [English](README.md) · **Türkçe**
 
