@@ -11,6 +11,10 @@ Formatlas is an all-in-one Windows x64 desktop application for image, video, aud
 - **Non-destructive by default:** Source files are never overwritten; name collisions automatically create numbered copies.
 - **Turkish & English interface:** Switch languages live in Settings without restarting.
 
+![Formatlas desktop interface](docs/media/formatlas-screenshot.png)
+
+![Formatlas quick walkthrough](docs/media/formatlas-demo.gif)
+
 ---
 
 ## Overview of Workspaces & Utilities
@@ -161,6 +165,9 @@ Powered by bundled [FFmpeg](https://ffmpeg.org/) (FFmpeg, FFprobe, FFplay):
 
 - Paste a single public video URL and download at **Best quality**, `1080p`, `720p`, `480p`, or **MP3 audio only** using bundled `yt-dlp` and FFmpeg. Defaults to `Downloads / Formatlas`.
 
+> [!IMPORTANT]
+> Only download content that you have the right or permission to download. Responsibility for compliance with copyright laws and platform terms lies solely with the user.
+
 ---
 
 ## Rip Disc
@@ -202,6 +209,9 @@ Powered by bundled [FFmpeg](https://ffmpeg.org/) (FFmpeg, FFprobe, FFplay):
 1. Download `Formatlas-<version>-Setup.msi` from the [Latest Release](https://github.com/eneeeskaraca/Formatlas/releases/latest).
 2. Run the installer and launch **Formatlas** from the Start menu or desktop shortcut.
 3. Uninstall anytime via **Settings → Apps → Installed apps → Formatlas → Uninstall**. The uninstaller cleanly closes running/tray instances and removes staged updates, preferences, context-menu entries, and startup registration while preserving your files.
+
+> [!NOTE]
+> **Windows SmartScreen warning:** Because Formatlas is an independent open-source release without a paid code-signing certificate, Windows Defender SmartScreen may display *"Windows protected your PC"* on first run. Click **More info** and then **Run anyway** to continue.
 
 ### Portable ZIP
 - Download `Formatlas-<version>-windows-x64.zip`, extract it, and run `Formatlas.exe` (keep `_internal` next to `Formatlas.exe`).

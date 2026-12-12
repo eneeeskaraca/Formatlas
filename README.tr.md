@@ -11,6 +11,10 @@ Formatlas, görsel, video, ses, PDF, belge, disk ve arşiv işlerini tek bir Win
 - **Kaynak dosyaları korur:** Orijinal dosyaların üzerine asla yazılmaz; ad çakışmalarında yeni çıktılar otomatik numaralandırılır.
 - **Türkçe ve İngilizce arayüz:** Ayarlar’dan yeniden başlatmaya gerek kalmadan anında dil değiştirilebilir.
 
+![Formatlas masaüstü arayüzü](docs/media/formatlas-screenshot.png)
+
+![Formatlas kısa tanıtım](docs/media/formatlas-demo.gif)
+
 ---
 
 ## Çalışma Alanları ve Yardımcı Araçlar
@@ -161,6 +165,9 @@ Paketle gelen [FFmpeg](https://ffmpeg.org/) (FFmpeg, FFprobe, FFplay) ile çalı
 
 - Herkese açık tek bir video bağlantısından **En yüksek kalite**, `1080p`, `720p`, `480p` veya yalnızca **MP3 ses** olarak indirin (`yt-dlp` ve FFmpeg paketle gelir). Varsayılan klasör `İndirilenler / Formatlas`’tır.
 
+> [!IMPORTANT]
+> Sadece indirme hakkınız olan içerikleri indirin; telif hakları ve platform kurallarına uyum konusundaki tüm sorumluluk kullanıcıya aittir.
+
 ---
 
 ## Disk aktar
@@ -202,6 +209,9 @@ Paketle gelen [FFmpeg](https://ffmpeg.org/) (FFmpeg, FFprobe, FFplay) ile çalı
 1. [En son sürümden](https://github.com/eneeeskaraca/Formatlas/releases/latest) `Formatlas-<sürüm>-Setup.msi` dosyasını indirin.
 2. Kurulumu tamamlayıp Başlat menüsünden veya masaüstünden **Formatlas**’ı açın.
 3. Kaldırmak için **Ayarlar → Uygulamalar → Yüklü uygulamalar → Formatlas → Kaldır** yolunu kullanın. Kaldırıcı açık ve bildirim alanındaki pencereleri kapatır; güncelleme kopyalarını, ayarları, sağ tık komutlarını ve başlangıç kaydını temizler (kişisel dosyalarınıza dokunmaz).
+
+> [!NOTE]
+> **Windows SmartScreen uyarısı:** Formatlas ücretli bir kod imzalama sertifikası olmadan yayınlanan açık kaynaklı bir uygulama olduğu için Windows Defender SmartScreen ilk çalıştırmada *"Windows bilgisayarınızı korudu"* uyarısı gösterebilir. Devam etmek için **Ek bilgi** ve ardından **Yine de çalıştır** seçeneğine tıklayın.
 
 ### Taşınabilir ZIP
 - `Formatlas-<sürüm>-windows-x64.zip` arşivini çıkarıp `Formatlas.exe` dosyasını açın (`_internal` klasörünü yanında tutun).
