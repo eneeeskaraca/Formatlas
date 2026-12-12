@@ -16,7 +16,7 @@ from yt_dlp.utils import DownloadError as ExtractorError, sanitize_filename
 
 from .converter import _publish
 from .i18n import tr
-from .media import MediaCancelled, MediaError, MediaOptions, media_tool, probe, process_media
+from .media import MediaCancelled, MediaOptions, media_tool, probe, process_media
 
 VIDEO_HEIGHTS = (None, 1080, 720, 480)
 _DEVICE_NAMES = re.compile(r"(?:con|prn|aux|nul|conin\$|conout\$|com[0-9¹²³]|lpt[0-9¹²³])", re.IGNORECASE)

@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  windows-tests:
+    name: Windows (Python 3.14 + C# Installer Tests)
+    runs-on: windows-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.14
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: "requirements*.txt"
+
+      - name: Install dev dependencies
+        shell: pwsh
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-dev.txt
+
+      - name: Lint with Ruff
+        shell: pwsh
+        run: ruff check formatlas tests launch.py
+
+      - name: Cache FFmpeg
+        uses: actions/cache@v4
+        with:
+          path: .tmp/ffmpeg
+          key: ffmpeg-9.1-full-1A86F2C8B51B4990
+
+      - name: Fetch and verify FFmpeg
+        shell: powershell
+        run: |
+          $ffmpegDir = .\scripts\fetch-ffmpeg.ps1
+          if (-not $ffmpegDir) { throw "Failed to resolve FFmpeg directory" }
+          $binDir = Join-Path $ffmpegDir "bin"
+          "FORMATLAS_FFMPEG_DIR=$binDir" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
+      - name: Run Python test suite
+        shell: pwsh
+        env:
+          QT_QPA_PLATFORM: offscreen
+          FORMATLAS_LANGUAGE: tr
+        run: pytest
+
+      - name: Compile and run C# installer tests
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          New-Item -Path .tmp -ItemType Directory -Force | Out-Null
+          $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+          $sources = @('scripts\installer\Maintenance.cs', 'scripts\installer\Update.cs')
+
+          $maintenanceExe = Join-Path $PWD '.tmp\MaintenanceTests.exe'
+          & $compiler /nologo /target:exe /main:MaintenanceTests /platform:x64 "/out:$maintenanceExe" @sources 'tests\MaintenanceTests.cs'
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & $maintenanceExe
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+          $updateExe = Join-Path $PWD '.tmp\UpdateTests.exe'
+          & $compiler /nologo /target:exe /main:UpdateTests /platform:x64 "/out:$updateExe" @sources 'tests\UpdateTests.cs'
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

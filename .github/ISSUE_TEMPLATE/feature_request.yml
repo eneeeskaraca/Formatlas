@@ -1,0 +1,50 @@
+name: Feature request
+description: Suggest a new format, tool, or improvement for Formatlas
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: workspace
+    attributes:
+      label: Workspace or area
+      options:
+        - Images
+        - Video and audio
+        - PDF and documents
+        - Archive
+        - Conversion Recipes
+        - Clipboard Image
+        - Logo Pack
+        - Clean Metadata
+        - Player
+        - Screen recording
+        - Download video
+        - Rip disc
+        - Batch rename
+        - Text to speech
+        - Settings / Windows integration
+        - CLI
+        - New utility
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What workflow or pain point would this solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you envision this feature working in Formatlas.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional notes on existing workarounds or alternative designs.
